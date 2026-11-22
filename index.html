@@ -6,7 +6,7 @@
     <title>OpenShellOrg</title>
     <meta
       name="description"
-      content="Shared rules for CLI tools and small helpers around better shells — especially Nushell. Not another shell language."
+      content="Standards and companion tools for predictable CLIs and structured shells."
     />
     <script>
       (function () {
@@ -21,7 +21,7 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="assets/site.css?v=home-plain-2" />
+    <link rel="stylesheet" href="assets/site.css?v=home-plain-3" />
     <link rel="alternate" type="application/rss+xml" title="OpenShellOrg News" href="news/feed.xml" />
   </head>
   <body>
@@ -39,72 +39,87 @@
         <img class="mark" src="assets/logo-mark.svg" width="256" height="256" alt="OpenShellOrg" />
         <h1>OpenShellOrg</h1>
         <p class="tag">
-          Better shells. Better CLIs. Less friction.
+          Standards and companion tools for predictable CLIs.
         </p>
         <p class="tag-sub">
-          We write shared rules for command-line tools, certify tools that follow them, and ship
-          small helpers around better shells — especially
+          Command-line tools still mix data with display formatting, guess silently at typos, and
+          dump walls of scrollback. We write practical CLI standards, certify tools that follow
+          them, and build companion utilities around structured shells like
           <a href="https://www.nushell.sh/">Nushell</a>.
-          We do not invent another shell language.
         </p>
         <div class="cta">
           <a class="primary" href="https://docs.opensh.org/">Docs</a>
-          <a class="secondary" href="https://docs.opensh.org/open-shell-org/philosophy.html">Philosophy</a>
+          <a class="secondary" href="https://docs.opensh.org/open-shell-org/philosophy/">Philosophy</a>
           <a class="secondary" href="https://github.com/openshellorg">GitHub</a>
           <a class="secondary" href="news/">News</a>
         </div>
         <p class="note">
-          Not
+          Not affiliated with
           <a href="https://github.com/NVIDIA/OpenShell">NVIDIA OpenShell</a>
           (agent sandbox runtime).
         </p>
       </section>
 
       <section class="story" aria-labelledby="care-heading">
-        <h2 id="care-heading">Three bets</h2>
+        <h2 id="care-heading">What we work on</h2>
         <ul class="idea-list">
           <li>
-            <strong>Flags you can learn once</strong>
-            SOS (“Save Our Syntax”) is a shared spelling for common options, plus a mark for
-            tools that keep that promise.
-          </li>
-          <li>
-            <strong>Pipes that carry real data</strong>
-            Classic shells jam “data for the next command” and “layout for your eyes” into the
-            same stream. Structured shells pass tables between commands and only format what you
-            see at the end. We endorse Nushell as the Unix-centric reference — we document the
-            model and ship helpers; we do not reinvent it.
-          </li>
-          <li>
-            <strong>Honesty when you hit Enter</strong>
-            If a project asks for a specific toolchain, the process that starts should be that
-            one — or the tool should install what’s needed and restart <em>this</em> command,
-            without rewriting the machine default.
+            <strong>A shared CLI standard</strong>
+            Common rules for option syntax (SOS), strict command dispatch, concise default output
+            with indexed logs, progressive help, multi-instance service management, and UTF-8
+            defaults. Built so both people and coding agents know what a command will do and can
+            reliably read what it returns.
             <span class="idea-more">
-              <a href="https://docs.opensh.org/shell-architecture/entrypoint-dispatch.html">Entrypoint Dispatch</a>
+              <a href="https://docs.opensh.org/open-shell-org/standard-intro/">Read the standard</a>
+            </span>
+          </li>
+          <li>
+            <strong>Structured data in pipes</strong>
+            Classic shells force stdout to double as both a human layout and a data stream, so
+            pipelines break whenever formatting changes. Structured shells pass typed tables
+            between commands and only format them for display at the end. We back
+            <a href="https://www.nushell.sh/">Nushell</a> as the reference shell and publish
+            architecture specs and companion libraries around it instead of inventing another shell
+            language.
+            <span class="idea-more">
+              <a href="https://docs.opensh.org/shell-architecture/">Shell architecture</a>
+            </span>
+          </li>
+          <li>
+            <strong>Running the version a project asks for</strong>
+            Version pins like <code>.nvmrc</code> or <code>engines.node</code> do nothing on their
+            own if hitting Enter still runs the wrong global binary. When you invoke a command
+            inside a pinned project, the entrypoint should install the missing version if needed
+            and re-run that command under it, without changing your machine default.
+            <span class="idea-more">
+              <a href="https://docs.opensh.org/shell-architecture/entrypoint-dispatch/">Shell pains</a>
             </span>
           </li>
         </ul>
       </section>
 
       <section class="story" aria-labelledby="exists-heading">
-        <h2 id="exists-heading">What exists today</h2>
+        <h2 id="exists-heading">Docs and tools</h2>
         <ul class="catalog">
           <li>
             <span class="catalog-title"><a href="https://docs.opensh.org/">Docs</a></span>
-            <span>Philosophy, SOS, and shell-architecture essays in one place.</span>
+            <span>Standards (SOS, CLI Dispatch, CLI Output, CLI Help, Service Manager, Config Lifecycle), certification, and tool manuals.</span>
           </li>
           <li>
             <span class="catalog-title"><a href="https://github.com/openshellorg/shell-architecture">shell-architecture</a></span>
-            <span>The thesis: structured pipelines, entrypoint honesty, division of labor.</span>
-          </li>
-          <li>
-            <span class="catalog-title"><a href="https://github.com/openshellorg/about">about</a></span>
-            <span>Orient yourself on a strange machine — OS, shell, and how to look around.</span>
+            <span>Specs covering structured pipelines, version dispatch, structured compiler runs, and separate command channels.</span>
           </li>
           <li>
             <span class="catalog-title"><a href="https://github.com/openshellorg/prohelp">prohelp</a></span>
-            <span>Progressive help for CLIs — the right depth when you ask.</span>
+            <span>Progressive CLI help engine and shell help command, driven by authored schemas instead of dumping every flag at once.</span>
+          </li>
+          <li>
+            <span class="catalog-title">
+              <a href="https://github.com/openshellorg/about">about</a>
+              /
+              <a href="https://github.com/openshellorg/info">info</a>
+            </span>
+            <span>Cross-platform machine orientation in one binary, plus a modern terminal reader for GNU Info manuals.</span>
           </li>
           <li>
             <span class="catalog-title">
@@ -112,35 +127,44 @@
               /
               <a href="https://github.com/openshellorg/nu-emit">nu-emit</a>
             </span>
-            <span>Small Nushell companions for require and emit patterns.</span>
+            <span>Require or relaunch commands under Nushell, and emit structured JSONL rows from C.</span>
+          </li>
+          <li>
+            <span class="catalog-title"><a href="https://github.com/openshellorg/project-map">project-map</a></span>
+            <span>Detect technology stacks in a directory tree and group files by role, shipped as a D library, CLI, and Nushell module.</span>
+          </li>
+          <li>
+            <span class="catalog-title"><a href="https://docs.opensh.org/tools/">More tools</a></span>
+            <span>Config key lifecycle checks (config-lifecycle), desktop-promoted prompts (terminal-gui-prompts), and early command-namespace prototypes (name, install, versions, isolate).</span>
           </li>
         </ul>
       </section>
 
       <section class="story" aria-labelledby="sibling-heading">
-        <h2 id="sibling-heading">A sibling workshop to DevCentr</h2>
+        <h2 id="sibling-heading">How we fit with DevCentr and HCI Nerdz</h2>
         <p class="lede">
-          File us next to
-          <a href="https://devcentr.org">DevCentr</a>:
-          that org helps teams set up and keep healthy environments;
-          OpenShellOrg writes what command-line tools and shells should agree on.
-          Two desks on the same floor — environments on one side, CLI/shell standards on the other.
+          OpenShellOrg works alongside two sister organizations.
+          <a href="https://devcentr.org">DevCentr</a> handles developer environments, orchestration,
+          and toolchain lifecycle management.
+          <a href="https://hci-nerdz.github.io/">HCI Nerdz</a> focuses on interface and UX design
+          outside the shell. OpenShellOrg owns the command-line layer: how tools parse arguments,
+          structure output, report errors, and integrate with shells.
         </p>
         <p class="story-more">
-          <a href="https://docs.devcentr.org/general-knowledge/explanation/infrastructure/toolchain-management.html">Toolchain Management</a>
+          <a href="https://docs.devcentr.org/general-knowledge/explanation/infrastructure/toolchain-management/">Toolchain Management</a>
           ·
-          <a href="https://docs.opensh.org/open-shell-org/philosophy.html">Philosophy</a>
+          <a href="https://docs.opensh.org/open-shell-org/philosophy/">Philosophy</a>
         </p>
       </section>
     </main>
     <footer class="site-footer" aria-label="Site footer">
       <p class="footer-related-label">Related projects</p>
       <p class="footer-related-links">
-        <a href="https://opensh.org/">OpenShellOrg</a>
-        ·
         <a href="https://devcentr.org">DevCentr</a>
         ·
-        <a href="https://github.com/dlang-supplemental">dlang-supplemental</a>
+        <a href="https://hci-nerdz.github.io/">HCI Nerdz</a>
+        ·
+        <a href="https://dlang-supplemental.github.io/">dlang-supplemental</a>
       </p>
     </footer>
     <script src="assets/theme.js?v=home-plain" defer></script>

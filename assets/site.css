@@ -501,6 +501,11 @@ h1 {
   letter-spacing: -0.02em;
 }
 
+.story code {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.9em;
+}
+
 .story .lede {
   margin: 0 0 1.35rem;
   color: var(--muted);

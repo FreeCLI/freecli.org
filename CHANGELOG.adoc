@@ -1,5 +1,12 @@
 = Changelog
 
+== 2026-11-22 — Front page copy refresh, footer fix, and diagram sync
+
+* Rewrite `index.html` front page copy: drop AI clichés, reflect the full CLI standard stack (SOS, CLI Dispatch, CLI Output, CLI Help, Service Manager, Config Lifecycle, UTF-8 defaults), update tool descriptions, add HCI Nerdz alongside DevCentr, and switch doc links to indexified URLs (`/` instead of `.html`).
+* Remove self-referential `OpenShellOrg` link from the *Related projects* footer on both `index.html` and `scripts/build-news.mjs`; add `HCI Nerdz` and link `dlang-supplemental` to its homepage (`https://dlang-supplemental.github.io/`).
+* Update `scripts/build-news.mjs` nav links from `openshellorg.github.io/docs/` to `docs.opensh.org/` and rebuild `news/`.
+* Resync `assets/diagrams/` from `openshellorg/shell-architecture` (`pnpm diagrams`).
+
 == 2026-11-15
 
 * The README contents list now sits under the header inside the expander.

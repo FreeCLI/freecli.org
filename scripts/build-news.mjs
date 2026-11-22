@@ -58,8 +58,8 @@ function layout({ title, description, active, body, rootPrefix = "../" }) {
       </a>
       <div class="links">
         <a href="${rootPrefix}news/"${active === "news" ? ' aria-current="page"' : ""}>News</a>
-        <a href="https://openshellorg.github.io/docs/">Docs</a>
-        <a href="https://openshellorg.github.io/docs/open-shell-org/philosophy.html">Philosophy</a>
+        <a href="https://docs.opensh.org/">Docs</a>
+        <a href="https://docs.opensh.org/open-shell-org/philosophy/">Philosophy</a>
         <a href="https://github.com/openshellorg">GitHub</a>
       </div>
     </nav>
@@ -67,11 +67,11 @@ function layout({ title, description, active, body, rootPrefix = "../" }) {
     <footer class="site-footer" aria-label="Site footer">
       <p class="footer-related-label">Related projects</p>
       <p class="footer-related-links">
-        <a href="https://openshellorg.github.io/">OpenShellOrg</a>
-        ·
         <a href="https://devcentr.org">DevCentr</a>
         ·
-        <a href="https://github.com/dlang-supplemental">dlang-supplemental</a>
+        <a href="https://hci-nerdz.github.io/">HCI Nerdz</a>
+        ·
+        <a href="https://dlang-supplemental.github.io/">dlang-supplemental</a>
       </p>
     </footer>
     <script src="${rootPrefix}assets/theme.js?v=3a337e3" defer></script>
@@ -164,7 +164,7 @@ async function main() {
     <main class="page">
       <h1>News</h1>
       <p class="lede">
-        Notes on OpenShellOrg — standards, tooling, and how the organization is taking shape.
+        Updates on CLI standards, companion tools, and shell architecture.
       </p>
       <ol class="feed">
         ${feedItems}
