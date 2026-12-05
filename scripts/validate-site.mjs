@@ -35,7 +35,7 @@ for (const [page, sources] of expectedProgressiveImages) {
 }
 
 const runtime = readFileSync(path.join(root, "assets", "themed-svg.js"), "utf8")
-if (!runtime.includes("@dev-centr/themed-svg@0.1.1/browser/themed-svg-element.js")) {
+if (!runtime.includes("@devcentr/themed-svg@0.1.1/browser/themed-svg-element.js")) {
   failures.push("assets/themed-svg.js: runtime is not pinned to 0.1.1")
 }
 if (!runtime.includes('selector: ".diagram-svg img"')) {

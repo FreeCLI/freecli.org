@@ -11,7 +11,7 @@ importers:
       '@asciidoctor/core':
         specifier: ^4.1.1
         version: 4.1.1
-      '@dev-centr/themed-svg':
+      '@devcentr/themed-svg':
         specifier: 0.1.1
         version: 0.1.1
       '@xmldom/xmldom':
@@ -29,8 +29,8 @@ packages:
       highlight.js:
         optional: true
 
-  '@dev-centr/themed-svg@0.1.1':
-    resolution: {integrity: sha512-hBZH3BKQErb3HRHOVUGL5mxPy6IHZ3EHMH0w4LoHtN+zmlj+wXC5ErVm5r0eTc8+IHN7OTjvaUMF+ZPhoNIMZA==}
+  '@devcentr/themed-svg@0.1.1':
+    resolution: {integrity: sha512-OfOJXw0adhc2/wDI540uIj44c+Jl+/qKf35bvERkQcdUc6G27aDQNYKEENqqfu0f33/HutJykxUn+DUTSs6QDg==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -82,7 +82,7 @@ snapshots:
 
   '@asciidoctor/core@4.1.1': {}
 
-  '@dev-centr/themed-svg@0.1.1':
+  '@devcentr/themed-svg@0.1.1':
     dependencies:
       '@xmldom/xmldom': 0.8.15
       color-name: 2.1.1
