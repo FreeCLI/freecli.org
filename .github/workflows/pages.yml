@@ -22,7 +22,7 @@ jobs:
 
       - uses: actions/checkout@v7
         with:
-          repository: openshellorg/shell-architecture
+          repository: FreeCLI/shell-architecture
           path: _diagram-src
 
       - uses: pnpm/action-setup@v6

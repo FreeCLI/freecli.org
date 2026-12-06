@@ -54,13 +54,13 @@ function layout({ title, description, active, body, rootPrefix = "../" }) {
     <nav class="topnav" aria-label="Site">
       <a class="brand" href="${rootPrefix}index.html">
         <img src="${rootPrefix}assets/logo-mark.svg" width="32" height="32" alt="" />
-        OpenShellOrg
+        FreeCLI
       </a>
       <div class="links">
         <a href="${rootPrefix}news/"${active === "news" ? ' aria-current="page"' : ""}>News</a>
-        <a href="https://docs.opensh.org/">Docs</a>
-        <a href="https://docs.opensh.org/open-shell-org/philosophy/">Philosophy</a>
-        <a href="https://github.com/openshellorg">GitHub</a>
+        <a href="https://docs.freecli.org/">Docs</a>
+        <a href="https://docs.freecli.org/freecli/philosophy/">Philosophy</a>
+        <a href="https://github.com/FreeCLI">GitHub</a>
       </div>
     </nav>
     ${body}
@@ -140,7 +140,7 @@ async function main() {
       </div>
     </main>`
     const page = layout({
-      title: `${post.title} · OpenShellOrg`,
+      title: `${post.title} · FreeCLI`,
       description: post.summary || post.title,
       active: "news",
       body,
@@ -174,8 +174,8 @@ async function main() {
   await writeFile(
     path.join(outDir, "index.html"),
     layout({
-      title: "News · OpenShellOrg",
-      description: "OpenShellOrg news and blog posts.",
+      title: "News · FreeCLI",
+      description: "FreeCLI news and blog posts.",
       active: "news",
       body: indexBody,
       rootPrefix: "../",
@@ -186,7 +186,7 @@ async function main() {
   // RSS
   const rssItems = posts
     .map((post) => {
-      const link = `https://opensh.org/news/${post.slug}.html`
+      const link = `https://freecli.org/news/${post.slug}.html`
       return `    <item>
       <title>${escapeHtml(post.title)}</title>
       <link>${link}</link>
@@ -200,16 +200,16 @@ async function main() {
   const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>OpenShellOrg News</title>
-    <link>https://opensh.org/news/</link>
-    <description>Standards, tooling, and the evolution of OpenShellOrg.</description>
+    <title>FreeCLI News</title>
+    <link>https://freecli.org/news/</link>
+    <description>Standards, tooling, and the evolution of FreeCLI.</description>
 ${rssItems}
   </channel>
 </rss>
 `
   await writeFile(path.join(outDir, "feed.xml"), rss, "utf8")
 
-  const siteOrigin = "https://opensh.org"
+  const siteOrigin = "https://freecli.org"
   const sitemapUrls = [
     `${siteOrigin}/`,
     `${siteOrigin}/news/`,

@@ -1,5 +1,5 @@
 /**
- * Synchronize committed OpenShell-native Themed SVG artifacts from shell-architecture.
+ * Synchronize committed FreeCLI-native Themed SVG artifacts from shell-architecture.
  */
 import { copyFileSync, existsSync, mkdirSync, readFileSync } from "node:fs"
 import path from "node:path"
@@ -26,7 +26,7 @@ function resolveDiagramSrc() {
     if (existsSync(c)) return c
   }
   throw new Error(
-    `Diagram source not found. Set DIAGRAM_SRC or checkout openshellorg/shell-architecture next to this repo.\nTried:\n${candidates.join("\n")}`,
+    `Diagram source not found. Set DIAGRAM_SRC or checkout FreeCLI/shell-architecture next to this repo.\nTried:\n${candidates.join("\n")}`,
   )
 }
 
