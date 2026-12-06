@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OpenShellOrg is now FreeCLI · FreeCLI</title>
+    <meta name="description" content="OpenShellOrg has become FreeCLI at freecli.org, and its open-shell project is now Plus Shell (plush). Existing opensh.org, docs.opensh.org, and GitHub links redirect to the new addresses." />
+    <script>
+      (function () {
+        var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      })();
+    </script>
+    <link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/site.css?v=themed-svg-1" />
+  </head>
+  <body>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch color theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+      </svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z" />
+      </svg>
+    </button>
+    <nav class="topnav" aria-label="Site">
+      <a class="brand" href="../index.html">
+        <img src="../assets/logo-mark.svg" width="32" height="32" alt="" />
+        FreeCLI
+      </a>
+      <div class="links">
+        <a href="../news/" aria-current="page">News</a>
+        <a href="https://docs.freecli.org/">Docs</a>
+        <a href="https://docs.freecli.org/freecli/philosophy/">Philosophy</a>
+        <a href="https://github.com/FreeCLI">GitHub</a>
+      </div>
+    </nav>
+    
+    <main class="page article">
+      <a class="back" href="./">← News</a>
+      <header>
+        <time datetime="2026-12-05">December 5, 2026</time>
+        <h1>OpenShellOrg is now FreeCLI</h1>
+        <p class="summary">OpenShellOrg has become FreeCLI at freecli.org, and its open-shell project is now Plus Shell (plush). Existing opensh.org, docs.opensh.org, and GitHub links redirect to the new addresses.</p>
+      </header>
+      <div class="body">
+        <div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>On December 5, 2026, OpenShellOrg became FreeCLI.
+The organization&#8217;s website has moved from <code>opensh.org</code> to <a href="https://freecli.org">freecli.org</a>, its documentation from <code>docs.opensh.org</code> to <a href="https://docs.freecli.org">docs.freecli.org</a>, and its GitHub organization from <code>openshellorg</code> to <a href="https://github.com/FreeCLI">github.com/FreeCLI</a>.
+At the same time, the shell formerly known as <code>open-shell</code> became Plus Shell, with the command <code>plush</code>.</p>
+</div>
+<div class="paragraph">
+<p>For developers, tool authors, and readers who use the projects or link to them, existing addresses remain active.
+All repositories moved from <code>github.com/openshellorg</code> to <code>github.com/FreeCLI</code>, and GitHub redirects the old repository URLs.
+Links pointing to <code>opensh.org</code> and <code>docs.opensh.org</code> redirect to the matching pages under <code>freecli.org</code>.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_why_the_name_changed"><a class="anchor" href="#_why_the_name_changed"></a>Why the name changed</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The rename settles a persistent snag at the keyboard.
+Across the old domain <code>opensh.org</code> and the <code>openshellorg</code> GitHub organization, the shortened name <code>opensh</code> kept getting mistyped as <code>openshell</code> — a slip frequent enough that the project&#8217;s own maintainer made it as well.</p>
+</div>
+<div class="paragraph">
+<p>Beyond the spelling trouble, the old name pointed toward a single shell rather than the broader work behind it.
+FreeCLI states what the project actually builds: free, open specifications for command-line interfaces.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_open_specs_for_existing_shells"><a class="anchor" href="#_open_specs_for_existing_shells"></a>Open specs for existing shells</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>FreeCLI publishes a family of open specifications for command-line tools and shells, in the manner of freedesktop.org.
+Each specification is named directly for what it does, such as the FreeCLI Help Protocol and the FreeCLI Command Namespace, rather than folded under a single shell&#8217;s brand.</p>
+</div>
+<div class="paragraph">
+<p>Those specifications are designed so any command-line tool can adopt them inside existing shells, including bash and PowerShell.
+Adopting a FreeCLI specification does not require switching shells, and giving the organization a CLI-focused name puts that boundary up front.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_plus_shell_and_current_releases"><a class="anchor" href="#_plus_shell_and_current_releases"></a>Plus Shell and current releases</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Within the renamed organization, Plus Shell serves as the FreeCLI reference shell.
+Its repository now sits at <a href="https://github.com/FreeCLI/plush">github.com/FreeCLI/plush</a>, paired with a site at <a href="https://plush.freecli.org">plush.freecli.org</a>, and the shell runs under the command <code>plush</code>.</p>
+</div>
+<div class="paragraph">
+<p>While the web domains, documentation, and GitHub repositories now carry the new names, the currently published releases predate the rename.
+Those releases remain <code>open-shell</code> v0.2.1 and <code>prohelp</code> v0.3.1.
+Anyone downloading <code>open-shell</code> v0.2.1 from the renamed repository will still see <code>open-shell</code> on its release files; a later release will rename those files to match Plus Shell.</p>
+</div>
+<div class="paragraph">
+<p>With redirects in place for <code>opensh.org</code>, <code>docs.opensh.org</code>, and <code>github.com/openshellorg</code>, existing links and repository URLs continue to resolve ahead of the later release that brings the packaged files under the Plus Shell name.</p>
+</div>
+</div>
+</div>
+      </div>
+    </main>
+    <footer class="site-footer" aria-label="Site footer">
+      <p class="footer-related-label">Related projects</p>
+      <p class="footer-related-links">
+        <a href="https://devcentr.org">DevCentr</a>
+        ·
+        <a href="https://hci-nerdz.github.io/">HCI Nerdz</a>
+        ·
+        <a href="https://dlang-supplemental.github.io/">dlang-supplemental</a>
+      </p>
+    </footer>
+    <script src="../assets/theme.js?v=3a337e3" defer></script>
+    <script src="../assets/themed-svg.js?v=1" type="module"></script>
+  </body>
+</html>

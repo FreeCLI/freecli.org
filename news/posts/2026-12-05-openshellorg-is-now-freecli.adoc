@@ -1,0 +1,38 @@
+= OpenShellOrg is now FreeCLI
+:revdate: 2026-12-05
+:description: OpenShellOrg has become FreeCLI at freecli.org, and its open-shell project is now Plus Shell (plush). Existing opensh.org, docs.opensh.org, and GitHub links redirect to the new addresses.
+
+On December 5, 2026, OpenShellOrg became FreeCLI.
+The organization's website has moved from `opensh.org` to link:https://freecli.org[freecli.org], its documentation from `docs.opensh.org` to link:https://docs.freecli.org[docs.freecli.org], and its GitHub organization from `openshellorg` to link:https://github.com/FreeCLI[github.com/FreeCLI].
+At the same time, the shell formerly known as `open-shell` became Plus Shell, with the command `plush`.
+
+For developers, tool authors, and readers who use the projects or link to them, existing addresses remain active.
+All repositories moved from `github.com/openshellorg` to `github.com/FreeCLI`, and GitHub redirects the old repository URLs.
+Links pointing to `opensh.org` and `docs.opensh.org` redirect to the matching pages under `freecli.org`.
+
+== Why the name changed
+
+The rename settles a persistent snag at the keyboard.
+Across the old domain `opensh.org` and the `openshellorg` GitHub organization, the shortened name `opensh` kept getting mistyped as `openshell` — a slip frequent enough that the project's own maintainer made it as well.
+
+Beyond the spelling trouble, the old name pointed toward a single shell rather than the broader work behind it.
+FreeCLI states what the project actually builds: free, open specifications for command-line interfaces.
+
+== Open specs for existing shells
+
+FreeCLI publishes a family of open specifications for command-line tools and shells, in the manner of freedesktop.org.
+Each specification is named directly for what it does, such as the FreeCLI Help Protocol and the FreeCLI Command Namespace, rather than folded under a single shell's brand.
+
+Those specifications are designed so any command-line tool can adopt them inside existing shells, including bash and PowerShell.
+Adopting a FreeCLI specification does not require switching shells, and giving the organization a CLI-focused name puts that boundary up front.
+
+== Plus Shell and current releases
+
+Within the renamed organization, Plus Shell serves as the FreeCLI reference shell.
+Its repository now sits at link:https://github.com/FreeCLI/plush[github.com/FreeCLI/plush], paired with a site at link:https://plush.freecli.org[plush.freecli.org], and the shell runs under the command `plush`.
+
+While the web domains, documentation, and GitHub repositories now carry the new names, the currently published releases predate the rename.
+Those releases remain `open-shell` v0.2.1 and `prohelp` v0.3.1.
+Anyone downloading `open-shell` v0.2.1 from the renamed repository will still see `open-shell` on its release files; a later release will rename those files to match Plus Shell.
+
+With redirects in place for `opensh.org`, `docs.opensh.org`, and `github.com/openshellorg`, existing links and repository URLs continue to resolve ahead of the later release that brings the packaged files under the Plus Shell name.

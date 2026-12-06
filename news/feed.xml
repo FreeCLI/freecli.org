@@ -5,6 +5,13 @@
     <link>https://freecli.org/news/</link>
     <description>Standards, tooling, and the evolution of FreeCLI.</description>
     <item>
+      <title>OpenShellOrg is now FreeCLI</title>
+      <link>https://freecli.org/news/openshellorg-is-now-freecli.html</link>
+      <guid>https://freecli.org/news/openshellorg-is-now-freecli.html</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>OpenShellOrg has become FreeCLI at freecli.org, and its open-shell project is now Plus Shell (plush). Existing opensh.org, docs.opensh.org, and GitHub links redirect to the new addresses.</description>
+    </item>
+    <item>
       <title>Agents trust the shell to read a file correctly</title>
       <link>https://freecli.org/news/agents-trust-the-shell-to-read-a-file-correctly.html</link>
       <guid>https://freecli.org/news/agents-trust-the-shell-to-read-a-file-correctly.html</guid>
