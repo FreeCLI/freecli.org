@@ -1,5 +1,10 @@
 = Changelog
 
+== 2026-12-05 — FreeCLI rename
+
+* Renamed for FreeCLI: OpenShellOrg is now FreeCLI (freecli.org) and open-shell is now Plus Shell (`plush`); links point to github.com/FreeCLI and docs.freecli.org.
+* Update `index.html`, news layout (`scripts/build-news.mjs`), logos, diagram README, and CI diagram checkout; rebuild `news/`, `robots.txt`, and `sitemap.xml` for freecli.org.
+
 == 2026-11-22 — Front page copy refresh, footer fix, and diagram sync
 
 * Rewrite `index.html` front page copy: drop AI clichés, reflect the full CLI standard stack (SOS, CLI Dispatch, CLI Output, CLI Help, Service Manager, Config Lifecycle, UTF-8 defaults), update tool descriptions, add HCI Nerdz alongside DevCentr, and switch doc links to indexified URLs (`/` instead of `.html`).

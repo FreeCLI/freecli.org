@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://opensh.org/sitemap.xml
+Sitemap: https://freecli.org/sitemap.xml
