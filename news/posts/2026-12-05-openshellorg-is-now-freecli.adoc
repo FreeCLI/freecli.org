@@ -31,8 +31,10 @@ Adopting a FreeCLI specification does not require switching shells, and giving t
 Within the renamed organization, Plus Shell serves as the FreeCLI reference shell.
 Its repository now sits at link:https://github.com/FreeCLI/plush[github.com/FreeCLI/plush], paired with a site at link:https://plush.freecli.org[plush.freecli.org], and the shell runs under the command `plush`.
 
-While the web domains, documentation, and GitHub repositories now carry the new names, the currently published releases predate the rename.
-Those releases remain `open-shell` v0.2.1 and `prohelp` v0.3.1.
-Anyone downloading `open-shell` v0.2.1 from the renamed repository will still see `open-shell` on its release files; a later release will rename those files to match Plus Shell.
+Plus Shell's current release is link:https://github.com/FreeCLI/plush/releases/tag/v0.3.1[plush v0.3.1].
+The rename landed in v0.3.0: the command, the DUB package at link:https://code.dlang.org/packages/plush[`plush`], the release files, and the Windows Terminal fragment all use the new name.
+v0.3.1 fixes the script that installs that fragment into `Fragments\FreeCLI`.
+prohelp's current release is link:https://github.com/FreeCLI/prohelp/releases/tag/v0.3.2[prohelp v0.3.2], which updates its links and text for FreeCLI; it is also on DUB.
+Releases of the shell through v0.2.1 still use the `open-shell` file names.
 
-With redirects in place for `opensh.org`, `docs.opensh.org`, and `github.com/openshellorg`, existing links and repository URLs continue to resolve ahead of the later release that brings the packaged files under the Plus Shell name.
+With redirects in place for `opensh.org`, `docs.opensh.org`, and `github.com/openshellorg`, existing links and repository URLs continue to resolve.
