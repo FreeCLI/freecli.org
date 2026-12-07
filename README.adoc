@@ -8,36 +8,36 @@ ifdef::env-github[]
 ++++
 <a id="readme-top"></a>
 <div align="center">
-<a href="https://github.com/openshellorg/opensh.org/graphs/contributors"><img src="https://img.shields.io/github/contributors/openshellorg/opensh.org.svg?style=for-the-badge" alt="Contributors"></a>
-<a href="https://github.com/openshellorg/opensh.org/network/members"><img src="https://img.shields.io/github/forks/openshellorg/opensh.org.svg?style=for-the-badge" alt="Forks"></a>
-<a href="https://github.com/openshellorg/opensh.org/stargazers"><img src="https://img.shields.io/github/stars/openshellorg/opensh.org.svg?style=for-the-badge" alt="Stars"></a>
-<a href="https://github.com/openshellorg/opensh.org/issues"><img src="https://img.shields.io/github/issues/openshellorg/opensh.org.svg?style=for-the-badge" alt="Issues"></a>
+<a href="https://github.com/FreeCLI/freecli.org/graphs/contributors"><img src="https://img.shields.io/github/contributors/FreeCLI/freecli.org.svg?style=for-the-badge" alt="Contributors"></a>
+<a href="https://github.com/FreeCLI/freecli.org/network/members"><img src="https://img.shields.io/github/forks/FreeCLI/freecli.org.svg?style=for-the-badge" alt="Forks"></a>
+<a href="https://github.com/FreeCLI/freecli.org/stargazers"><img src="https://img.shields.io/github/stars/FreeCLI/freecli.org.svg?style=for-the-badge" alt="Stars"></a>
+<a href="https://github.com/FreeCLI/freecli.org/issues"><img src="https://img.shields.io/github/issues/FreeCLI/freecli.org.svg?style=for-the-badge" alt="Issues"></a>
 <br />
 <h3 align="center">FreeCLI site</h3>
 <p align="center">
 FreeCLI organization landing at https://freecli.org.<br />
 <a href="https://freecli.org/"><strong>Explore the site »</strong></a><br /><br />
-<a href="https://github.com/openshellorg/opensh.org/issues">Report Bug</a>
+<a href="https://github.com/FreeCLI/freecli.org/issues">Report Bug</a>
 &middot;
-<a href="https://github.com/openshellorg/opensh.org/issues">Request Feature</a>
+<a href="https://github.com/FreeCLI/freecli.org/issues">Request Feature</a>
 </p>
 </div>
 ++++
 endif::[]
 
 ifndef::env-github[]
-image:https://img.shields.io/github/contributors/openshellorg/opensh.org.svg?style=for-the-badge[Contributors,link=https://github.com/openshellorg/opensh.org/graphs/contributors]
-image:https://img.shields.io/github/forks/openshellorg/opensh.org.svg?style=for-the-badge[Forks,link=https://github.com/openshellorg/opensh.org/network/members]
-image:https://img.shields.io/github/stars/openshellorg/opensh.org.svg?style=for-the-badge[Stars,link=https://github.com/openshellorg/opensh.org/stargazers]
-image:https://img.shields.io/github/issues/openshellorg/opensh.org.svg?style=for-the-badge[Issues,link=https://github.com/openshellorg/opensh.org/issues]
+image:https://img.shields.io/github/contributors/FreeCLI/freecli.org.svg?style=for-the-badge[Contributors,link=https://github.com/FreeCLI/freecli.org/graphs/contributors]
+image:https://img.shields.io/github/forks/FreeCLI/freecli.org.svg?style=for-the-badge[Forks,link=https://github.com/FreeCLI/freecli.org/network/members]
+image:https://img.shields.io/github/stars/FreeCLI/freecli.org.svg?style=for-the-badge[Stars,link=https://github.com/FreeCLI/freecli.org/stargazers]
+image:https://img.shields.io/github/issues/FreeCLI/freecli.org.svg?style=for-the-badge[Issues,link=https://github.com/FreeCLI/freecli.org/issues]
 
 = FreeCLI site
 
 FreeCLI organization landing at https://freecli.org.
 
 link:https://freecli.org/[Explore the site] ·
-link:https://github.com/openshellorg/opensh.org/issues[Report Bug] ·
-link:https://github.com/openshellorg/opensh.org/issues[Request Feature]
+link:https://github.com/FreeCLI/freecli.org/issues[Report Bug] ·
+link:https://github.com/FreeCLI/freecli.org/issues[Request Feature]
 endif::[]
 
 ++++
@@ -107,7 +107,7 @@ CI runs the same build before deploying GitHub Pages.
 
 FreeCLI — openshell@devcentr.org
 
-* Project: https://github.com/openshellorg/opensh.org
+* Project: https://github.com/FreeCLI/freecli.org
 * Site: https://freecli.org
 
 ++++

@@ -1,5 +1,10 @@
 = Changelog
 
+== 2026-12-06 — Served at freecli.org
+
+* The site is served at freecli.org (`CNAME`); the repository moved to `FreeCLI/freecli.org`. README links follow it, and the October 5 post links the design considerations page on docs.freecli.org.
+* News: the FreeCLI announcement covers plush v0.3.1 and prohelp v0.3.2, dates the domain move to December 6, and drops claims the record does not support.
+
 == 2026-12-05 — FreeCLI rename
 
 * Renamed for FreeCLI: OpenShellOrg is now FreeCLI (freecli.org) and open-shell is now Plus Shell (`plush`); links point to github.com/FreeCLI and docs.freecli.org.

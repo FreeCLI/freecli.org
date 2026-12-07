@@ -50,5 +50,5 @@ None of this is exotic.
 Nushell already behaves this way, and PowerShell 7 mostly does.
 What is missing is a standard that says shells and SOS-compliant tools *must*, so agent authors can rely on it instead of rediscovering the bug repository by repository.
 
-The normative text is in the standard's link:https://docs.opensh.org/open-shell-org/standard-design-considerations/[Design Considerations], under AI compatibility concerns.
+The normative text is in the standard's link:https://docs.freecli.org/freecli/standard-design-considerations/[Design Considerations], under AI compatibility concerns.
 Until shells meet it, put a byte-signature guard in front of your commits; Dev-Centr's link:https://docs.devcentr.org/general-knowledge/how-to/prevent-text-encoding-corruption/[Prevent text encoding corruption] guide shows one.
