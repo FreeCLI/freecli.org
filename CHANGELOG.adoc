@@ -2,6 +2,8 @@
 
 == 2026-12-06 — Served at freecli.org
 
+* Site logos match the org profile mark in `FreeCLI/.github` (`profile/assets`). The hero and favicon use the plate. The previous `{OSO}` tile remains only in that repo's `brand/2026-oso/` archive.
+
 * The site is served at freecli.org (`CNAME`); the repository moved to `FreeCLI/freecli.org`. README links follow it, and the October 5 post links the design considerations page on docs.freecli.org.
 * News: the FreeCLI announcement covers plush v0.3.1 and prohelp v0.3.2, dates the domain move to December 6, and drops claims the record does not support.
 

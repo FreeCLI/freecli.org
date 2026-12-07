@@ -40,7 +40,7 @@ function layout({ title, description, active, body, rootPrefix = "../" }) {
         document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
       })();
     </script>
-    <link rel="icon" href="${rootPrefix}assets/logo-mark.svg" type="image/svg+xml" />
+    <link rel="icon" href="${rootPrefix}assets/logo-mark-plate.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -53,7 +53,7 @@ function layout({ title, description, active, body, rootPrefix = "../" }) {
     ${themeToggle}
     <nav class="topnav" aria-label="Site">
       <a class="brand" href="${rootPrefix}index.html">
-        <img src="${rootPrefix}assets/logo-mark.svg" width="32" height="32" alt="" />
+        <img src="${rootPrefix}assets/logo-mark-plate.svg" width="32" height="32" alt="" />
         FreeCLI
       </a>
       <div class="links">
