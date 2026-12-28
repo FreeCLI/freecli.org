@@ -5,6 +5,7 @@
   "packageManager": "pnpm@10.28.2",
   "scripts": {
     "build": "pnpm test && node scripts/build-news.mjs",
+    "stage": "node scripts/stage-dist.mjs",
     "news": "node scripts/build-news.mjs",
     "diagrams": "node scripts/build-diagrams.mjs && node scripts/sync-playtime-diagrams.mjs --sync",
     "diagrams:check": "node scripts/build-diagrams.mjs --check && node scripts/sync-playtime-diagrams.mjs",

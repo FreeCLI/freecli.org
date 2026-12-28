@@ -23,6 +23,7 @@ diagrams/.cache/**
 !robots.txt
 !sitemap.xml
 !CNAME
+!netlify.toml
 !.github/
 !.github/**
 !/.editorconfig
