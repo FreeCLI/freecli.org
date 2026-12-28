@@ -5,7 +5,7 @@
   "packageManager": "pnpm@10.28.2",
   "scripts": {
     "dev": "pnpm stage:public && vinxi dev",
-    "build": "pnpm test && pnpm stage:public && vinxi build",
+    "build": "pnpm test && pnpm stage:public && vinxi build && node scripts/postbuild-assets.mjs",
     "start": "vinxi start",
     "stage:public": "node scripts/stage-public.mjs",
     "news": "node scripts/build-news.mjs",

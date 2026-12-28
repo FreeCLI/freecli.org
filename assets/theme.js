@@ -3,9 +3,17 @@
  * Manual light/dark override lasts until the next prefers-color-scheme change.
  */
 (function () {
+  const STORAGE_KEY = "freecli-theme"
   const root = document.documentElement
   const mq = window.matchMedia("(prefers-color-scheme: dark)")
   let override = null
+
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY)
+    if (saved === "light" || saved === "dark") {
+      override = saved
+    }
+  } catch (e) {}
 
   function systemTheme() {
     return mq.matches ? "dark" : "light"
@@ -27,11 +35,17 @@
 
   function toggle() {
     override = appliedTheme() === "dark" ? "light" : "dark"
+    try {
+      localStorage.setItem(STORAGE_KEY, override)
+    } catch (e) {}
     apply()
   }
 
   function onSystemChange() {
     override = null
+    try {
+      localStorage.removeItem(STORAGE_KEY)
+    } catch (e) {}
     apply()
   }
 
