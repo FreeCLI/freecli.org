@@ -7,7 +7,9 @@
     <meta name="description" content="FreeCLI news and blog posts." />
     <script>
       (function () {
-        var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var s = null;
+        try { s = localStorage.getItem("freecli-theme"); } catch (e) {}
+        var dark = s ? s === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
         document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
       })();
     </script>
@@ -21,7 +23,23 @@
     <link rel="stylesheet" href="../assets/site.css?v=themed-svg-1" />
   </head>
   <body>
-    <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch color theme">
+    <header class="site-header">
+      <nav class="topnav" aria-label="Site">
+        <a class="brand" href="/">
+          <img class="logo-on-light" src="../assets/logo-mark.svg" width="36" height="21" alt="" />
+          <img class="logo-on-dark" src="../assets/logo-mark-on-dark.svg" width="36" height="21" alt="" />
+          <span class="fc-wordmark" aria-label="FreeCLI"><span class="fc-b">{</span><span class="fc-f">F</span><span class="fc-r">r</span><span class="fc-e1">e</span><span class="fc-e2">e</span><span class="fc-c">C</span><span class="fc-l">L</span><span class="fc-i">I</span><span class="fc-b">}</span></span>
+        </a>
+        <div class="nav-right">
+          <div class="links">
+            <a href="/certify">Get Certified</a>
+            <a href="/submit">Submit</a>
+            <a href="/projects">Projects</a>
+            <a href="../news/" aria-current="page">News</a>
+            <a href="https://docs.freecli.org/">Docs</a>
+            <a href="https://github.com/FreeCLI">GitHub</a>
+          </div>
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch color theme">
       <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
         <circle cx="12" cy="12" r="4" />
         <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
@@ -30,19 +48,9 @@
         <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z" />
       </svg>
     </button>
-    <nav class="topnav" aria-label="Site">
-      <a class="brand" href="/">
-        <img src="../assets/logo-mark-plate.svg" width="32" height="32" alt="" />
-        FreeCLI
-      </a>
-      <div class="links">
-        <a href="/certify">Certify</a>
-        <a href="../news/" aria-current="page">News</a>
-        <a href="https://docs.freecli.org/">Docs</a>
-        <a href="https://docs.freecli.org/freecli/philosophy.html">Philosophy</a>
-        <a href="https://github.com/FreeCLI">GitHub</a>
-      </div>
-    </nav>
+        </div>
+      </nav>
+    </header>
     
     <main class="page">
       <h1>News</h1>
@@ -95,14 +103,23 @@
       </ol>
     </main>
     <footer class="site-footer" aria-label="Site footer">
-      <p class="footer-related-label">Related projects</p>
-      <p class="footer-related-links">
-        <a href="https://devcentr.org">DevCentr</a>
-        ·
-        <a href="https://hci-nerdz.github.io/">HCI Nerdz</a>
-        ·
-        <a href="https://dlang-supplemental.github.io/">dlang-supplemental</a>
-      </p>
+      <div class="footer-inner">
+        <div class="footer-brand-row">
+          <img class="logo-on-light" src="../assets/logo-mark.svg" width="28" height="16" alt="" />
+          <img class="logo-on-dark" src="../assets/logo-mark-on-dark.svg" width="28" height="16" alt="" />
+          <span class="footer-wordmark">FreeCLI</span>
+        </div>
+        <div>
+          <p class="footer-related-label">Related projects</p>
+          <p class="footer-related-links">
+            <a href="https://devcentr.org">DevCentr</a>
+            ·
+            <a href="https://hci-nerdz.github.io/">HCI Nerdz</a>
+            ·
+            <a href="https://dlang-supplemental.github.io/">dlang-supplemental</a>
+          </p>
+        </div>
+      </div>
     </footer>
     <script src="../assets/theme.js?v=3a337e3" defer></script>
     <script src="../assets/themed-svg.js?v=1" type="module"></script>

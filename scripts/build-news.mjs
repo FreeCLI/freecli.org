@@ -36,7 +36,9 @@ function layout({ title, description, active, body, rootPrefix = "../" }) {
     <meta name="description" content="${escapeHtml(description)}" />
     <script>
       (function () {
-        var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var s = null;
+        try { s = localStorage.getItem("freecli-theme"); } catch (e) {}
+        var dark = s ? s === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
         document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
       })();
     </script>
@@ -50,30 +52,45 @@ function layout({ title, description, active, body, rootPrefix = "../" }) {
     <link rel="stylesheet" href="${rootPrefix}assets/site.css?v=themed-svg-1" />
   </head>
   <body>
-    ${themeToggle}
-    <nav class="topnav" aria-label="Site">
-      <a class="brand" href="/">
-        <img src="${rootPrefix}assets/logo-mark-plate.svg" width="32" height="32" alt="" />
-        FreeCLI
-      </a>
-      <div class="links">
-        <a href="/certify">Certify</a>
-        <a href="${rootPrefix}news/"${active === "news" ? ' aria-current="page"' : ""}>News</a>
-        <a href="https://docs.freecli.org/">Docs</a>
-        <a href="https://docs.freecli.org/freecli/philosophy.html">Philosophy</a>
-        <a href="https://github.com/FreeCLI">GitHub</a>
-      </div>
-    </nav>
+    <header class="site-header">
+      <nav class="topnav" aria-label="Site">
+        <a class="brand" href="/">
+          <img class="logo-on-light" src="${rootPrefix}assets/logo-mark.svg" width="36" height="21" alt="" />
+          <img class="logo-on-dark" src="${rootPrefix}assets/logo-mark-on-dark.svg" width="36" height="21" alt="" />
+          <span class="fc-wordmark" aria-label="FreeCLI"><span class="fc-b">{</span><span class="fc-f">F</span><span class="fc-r">r</span><span class="fc-e1">e</span><span class="fc-e2">e</span><span class="fc-c">C</span><span class="fc-l">L</span><span class="fc-i">I</span><span class="fc-b">}</span></span>
+        </a>
+        <div class="nav-right">
+          <div class="links">
+            <a href="/certify">Get Certified</a>
+            <a href="/submit">Submit</a>
+            <a href="/projects">Projects</a>
+            <a href="${rootPrefix}news/"${active === "news" ? ' aria-current="page"' : ""}>News</a>
+            <a href="https://docs.freecli.org/">Docs</a>
+            <a href="https://github.com/FreeCLI">GitHub</a>
+          </div>
+          ${themeToggle}
+        </div>
+      </nav>
+    </header>
     ${body}
     <footer class="site-footer" aria-label="Site footer">
-      <p class="footer-related-label">Related projects</p>
-      <p class="footer-related-links">
-        <a href="https://devcentr.org">DevCentr</a>
-        ·
-        <a href="https://hci-nerdz.github.io/">HCI Nerdz</a>
-        ·
-        <a href="https://dlang-supplemental.github.io/">dlang-supplemental</a>
-      </p>
+      <div class="footer-inner">
+        <div class="footer-brand-row">
+          <img class="logo-on-light" src="${rootPrefix}assets/logo-mark.svg" width="28" height="16" alt="" />
+          <img class="logo-on-dark" src="${rootPrefix}assets/logo-mark-on-dark.svg" width="28" height="16" alt="" />
+          <span class="footer-wordmark">FreeCLI</span>
+        </div>
+        <div>
+          <p class="footer-related-label">Related projects</p>
+          <p class="footer-related-links">
+            <a href="https://devcentr.org">DevCentr</a>
+            ·
+            <a href="https://hci-nerdz.github.io/">HCI Nerdz</a>
+            ·
+            <a href="https://dlang-supplemental.github.io/">dlang-supplemental</a>
+          </p>
+        </div>
+      </div>
     </footer>
     <script src="${rootPrefix}assets/theme.js?v=3a337e3" defer></script>
     <script src="${rootPrefix}assets/themed-svg.js?v=1" type="module"></script>

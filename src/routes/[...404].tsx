@@ -10,7 +10,7 @@ export default function NotFound() {
       <h1>Page Not Found</h1>
       <p class="portal-lede">
         The requested page does not exist. Try <A href="/">Home</A>,{" "}
-        <A href="/certify">Certification</A>, <A href="/projects">Projects</A>, or{" "}
+        <A href="/certify">Get Certified</A>, <A href="/projects">Projects</A>, or{" "}
         <a href="/news/">News</a>.
       </p>
     </main>

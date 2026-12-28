@@ -1,9 +1,12 @@
 /* Supplemental styles for the unified certification portal routes, inheriting tokens from /assets/site.css. */
 
 .portal {
-  max-width: 960px;
+  max-width: var(--rail-width, 1080px);
   margin: 0 auto;
-  padding: 2rem 1.5rem 4rem;
+  padding: 2.5rem 2rem 4rem;
+  border-left: 1px dashed var(--grid-line, var(--rule));
+  border-right: 1px dashed var(--grid-line, var(--rule));
+  border-bottom: 1px dashed var(--grid-line, var(--rule));
 }
 
 .cert-logo {

@@ -16,7 +16,7 @@ export default function CertifyPage() {
 
   return (
     <main class="portal">
-      <Title>Certification · FreeCLI</Title>
+      <Title>Get Certified · FreeCLI</Title>
 
       <header>
         <div class="cert-logo" aria-label="{FreeCLI}">
