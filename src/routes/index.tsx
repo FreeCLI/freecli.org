@@ -123,6 +123,7 @@ export default function Home() {
         {/* Band 2: Three Specification Tiers (compact linked compliance options) */}
         <section class="grid-band" aria-labelledby="specs-heading">
           <div class="band-header">
+            <p class="eyebrow hue-sky">Compliance options</p>
             <h2 id="specs-heading">Three Specification Tiers</h2>
             <p class="band-sub">
               Choose one of three compliance options for your CLI app. Basic is a portable subset
@@ -225,7 +226,7 @@ export default function Home() {
         {/* Band 3: Flagship Products (Plush Shell FIRST, ProHelp SECOND) */}
         <section class="grid-band" aria-labelledby="products-heading">
           <div class="band-header">
-            <p class="eyebrow hue-violet">02 / Flagship products</p>
+            <p class="eyebrow hue-violet">Flagship products</p>
             <h2 id="products-heading">Built in the open, verified in real terminals.</h2>
           </div>
 
@@ -329,13 +330,13 @@ export default function Home() {
         {/* Band 4: Why FreeCLI Exists (problem details moved here) */}
         <section class="grid-band" aria-labelledby="why-heading">
           <div class="band-header">
-            <p class="eyebrow hue-coral">03 / Why FreeCLI</p>
+            <p class="eyebrow hue-coral">Why FreeCLI</p>
             <h2 id="why-heading">Why the command-line boundary still breaks.</h2>
           </div>
 
           <div class="grid-cols-3">
             <div class="problem-cell">
-              <span class="problem-index hue-coral">01 · MIXED CHANNELS</span>
+              <span class="problem-index hue-coral">MIXED CHANNELS</span>
               <h3>Display mixed with data</h3>
               <p>
                 Command-line tools still mix data with display formatting, so downstream pipelines
@@ -343,7 +344,7 @@ export default function Home() {
               </p>
             </div>
             <div class="problem-cell">
-              <span class="problem-index hue-amber">02 · SILENT FAILURES</span>
+              <span class="problem-index hue-amber">SILENT FAILURES</span>
               <h3>Guessing &amp; scrollback walls</h3>
               <p>
                 Classic tools guess silently at typos, dump walls of unstructured help text, and
@@ -351,7 +352,7 @@ export default function Home() {
               </p>
             </div>
             <div class="problem-cell">
-              <span class="problem-index hue-sky">03 · SHELL DRIFT</span>
+              <span class="problem-index hue-sky">SHELL DRIFT</span>
               <h3>Version pins &amp; hidden quirks</h3>
               <p>
                 Project version pins do nothing when Enter invokes the wrong global binary, and
@@ -365,7 +366,7 @@ export default function Home() {
         <section class="grid-band" aria-labelledby="tools-heading">
           <div class="band-header" style={{ display: "flex", "flex-wrap": "wrap", "justify-content": "space-between", "align-items": "flex-end", gap: "1rem" }}>
             <div>
-              <p class="eyebrow hue-amber">04 / Tools &amp; architecture</p>
+              <p class="eyebrow hue-amber">Tools &amp; architecture</p>
               <h2 id="tools-heading">Companion utilities, libraries, and specs.</h2>
             </div>
             <A class="strip-btn secondary" href="/tools">
@@ -489,7 +490,7 @@ export default function Home() {
         <section class="grid-band grid-cols-2" aria-labelledby="sibling-heading">
           <div class="split-cell">
             <div>
-              <p class="eyebrow hue-coral">05 / Collaboration</p>
+              <p class="eyebrow hue-coral">Collaboration</p>
               <h2 id="sibling-heading">How FreeCLI fits</h2>
               <p>
                 FreeCLI works alongside two sister organizations.{" "}
@@ -511,7 +512,7 @@ export default function Home() {
 
           <div class="split-cell band-dotted-bg">
             <div>
-              <p class="eyebrow hue-cyan">06 / Next step</p>
+              <p class="eyebrow hue-cyan">Next step</p>
               <h2>Build with FreeCLI</h2>
               <p>
                 Start with the tier that fits your target shells—Basic, Extended, or Frontier—then

@@ -69,7 +69,7 @@ export default function PlushPage() {
         {/* Core Capabilities */}
         <section class="grid-band" aria-labelledby="plush-features-heading">
           <div class="band-header">
-            <p class="eyebrow hue-violet">01 / Capabilities</p>
+            <p class="eyebrow hue-violet">Capabilities</p>
             <h2 id="plush-features-heading">Designed for structured output and calm sessions.</h2>
           </div>
 
@@ -115,7 +115,7 @@ export default function PlushPage() {
         {/* Install & Quickstart */}
         <section class="grid-band spec-detail-grid" aria-labelledby="plush-install-heading">
           <div class="spec-detail-copy">
-            <p class="eyebrow hue-amber">02 / Quickstart</p>
+            <p class="eyebrow hue-amber">Quickstart</p>
             <h2 id="plush-install-heading" style={{ margin: 0, "font-size": "1.5rem" }}>
               Run Plush locally
             </h2>

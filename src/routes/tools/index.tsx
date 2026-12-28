@@ -32,7 +32,7 @@ export default function ToolsIndexPage() {
         {/* Flagships */}
         <section class="grid-band">
           <div class="band-header">
-            <p class="eyebrow hue-violet">01 / Flagships</p>
+            <p class="eyebrow hue-violet">Flagships</p>
             <h2>Core platforms</h2>
           </div>
           <div class="grid-cols-2">
@@ -62,7 +62,7 @@ export default function ToolsIndexPage() {
         {/* Companion Tools */}
         <section class="grid-band">
           <div class="band-header">
-            <p class="eyebrow hue-cyan">02 / Companion Projects</p>
+            <p class="eyebrow hue-cyan">Companion Projects</p>
             <h2>Specifications, frameworks, and utilities</h2>
           </div>
           <div class="tools-grid">

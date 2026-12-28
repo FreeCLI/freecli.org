@@ -69,7 +69,7 @@ export default function ProHelpPage() {
         <section class="grid-band">
           <div class="showcase-row">
             <div class="showcase-copy">
-              <span class="showcase-kicker hue-green">01 / Intro-First Blank Run</span>
+              <span class="showcase-kicker hue-green">Intro-First Blank Run</span>
               <h3>Helpful before you know the flags</h3>
               <p>
                 Bare invocation prints your app icon slot, title, summary, description, links,{" "}
@@ -128,7 +128,7 @@ export default function ProHelpPage() {
               </figure>
             </div>
             <div class="showcase-copy">
-              <span class="showcase-kicker hue-sky">02 / Semantic Hierarchy</span>
+              <span class="showcase-kicker hue-sky">Semantic Hierarchy</span>
               <h3>Quiet palette, app hues left free</h3>
               <p>
                 A 5-tier white/grey neutral priority ladder paired with low-saturation Sage Green,
@@ -143,7 +143,7 @@ export default function ProHelpPage() {
         {/* Authoring & 1-Line Integration */}
         <section class="grid-band spec-detail-grid" aria-labelledby="prohelp-integrate-heading">
           <div class="spec-detail-copy">
-            <p class="eyebrow hue-amber">03 / Integration</p>
+            <p class="eyebrow hue-amber">Integration</p>
             <h2 id="prohelp-integrate-heading" style={{ margin: 0, "font-size": "1.5rem" }}>
               Author once, intercept in one line
             </h2>
