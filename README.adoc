@@ -100,7 +100,7 @@ CI runs the same build before deploying GitHub Pages.
 === Other links
 
 * Docs: https://docs.freecli.org/
-* Philosophy: https://docs.freecli.org/freecli/philosophy/
+* Philosophy: https://docs.freecli.org/freecli/philosophy.html
 * Changelog: link:CHANGELOG.adoc[]
 
 == Contact

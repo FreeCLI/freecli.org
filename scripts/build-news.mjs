@@ -59,7 +59,7 @@ function layout({ title, description, active, body, rootPrefix = "../" }) {
       <div class="links">
         <a href="${rootPrefix}news/"${active === "news" ? ' aria-current="page"' : ""}>News</a>
         <a href="https://docs.freecli.org/">Docs</a>
-        <a href="https://docs.freecli.org/freecli/philosophy/">Philosophy</a>
+        <a href="https://docs.freecli.org/freecli/philosophy.html">Philosophy</a>
         <a href="https://github.com/FreeCLI">GitHub</a>
       </div>
     </nav>

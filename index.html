@@ -49,7 +49,8 @@
         </p>
         <div class="cta">
           <a class="primary" href="https://docs.freecli.org/">Docs</a>
-          <a class="secondary" href="https://docs.freecli.org/freecli/philosophy/">Philosophy</a>
+          <a class="secondary" href="https://docs.freecli.org/freecli/certification-about.html">Certification</a>
+          <a class="secondary" href="https://docs.freecli.org/freecli/philosophy.html">Philosophy</a>
           <a class="secondary" href="https://github.com/FreeCLI">GitHub</a>
           <a class="secondary" href="news/">News</a>
         </div>
@@ -59,13 +60,15 @@
         <h2 id="care-heading">What we work on</h2>
         <ul class="idea-list">
           <li>
-            <strong>A shared CLI standard</strong>
-            Common rules for option syntax (SOS), strict command dispatch, concise default output
-            with indexed logs, progressive help, multi-instance service management, and UTF-8
-            defaults. Built so both people and coding agents know what a command will do and can
-            reliably read what it returns.
+            <strong>Tiered, open CLI specs (Basic &rarr; Extended &rarr; Frontier)</strong>
+            <strong>FreeCLI Basic 1.0</strong> covers cross-shell portable flags, strict command
+            dispatch, concise default output with indexed logs, progressive help, and UTF-8
+            defaults (formerly called SOS). <strong>FreeCLI Extended 1.0</strong> adds
+            capability-negotiated rich terminal protocols without breaking pipes.
+            <strong>FreeCLI Frontier 0.1</strong> adds schema-first tools and modern native shell
+            syntax. Each app declares its spec versions and audits the active shell dynamically.
             <span class="idea-more">
-              <a href="https://docs.freecli.org/freecli/standard-intro/">Read the standard</a>
+              <a href="https://docs.freecli.org/freecli/standard-intro.html">Read the specs</a>
             </span>
           </li>
           <li>
@@ -73,8 +76,8 @@
             Classic shells force stdout to double as both a human layout and a data stream, so
             pipelines break whenever formatting changes. Structured shells pass typed tables
             between commands and only format them for display at the end. We ship
-            <a href="https://plush.freecli.org/">Plus Shell</a> (<code>plush</code>) as the FreeCLI
-            reference shell and publish architecture specs and companion libraries around it.
+            <a href="https://plush.freecli.org/">Plush Shell</a> (<code>plush</code>) as the FreeCLI
+            Frontier reference shell and publish architecture specs and companion libraries around it.
             <span class="idea-more">
               <a href="https://docs.freecli.org/shell-architecture/">Shell architecture</a>
             </span>
@@ -86,7 +89,7 @@
             inside a pinned project, the entrypoint should install the missing version if needed
             and re-run that command under it, without changing your machine default.
             <span class="idea-more">
-              <a href="https://docs.freecli.org/shell-architecture/entrypoint-dispatch/">Shell pains</a>
+              <a href="https://docs.freecli.org/shell-architecture/entrypoint-dispatch.html">Shell pains</a>
             </span>
           </li>
         </ul>
@@ -97,7 +100,7 @@
         <ul class="catalog">
           <li>
             <span class="catalog-title"><a href="https://docs.freecli.org/">Docs</a></span>
-            <span>Standards (SOS, CLI Dispatch, CLI Output, CLI Help, Service Manager, Config Lifecycle), certification, and tool manuals.</span>
+            <span>FreeCLI Basic, Extended, and Frontier specs, optional Shims and Service tracks, automated certification, and tool manuals.</span>
           </li>
           <li>
             <span class="catalog-title"><a href="https://github.com/FreeCLI/shell-architecture">shell-architecture</a></span>
@@ -147,7 +150,7 @@
         <p class="story-more">
           <a href="https://docs.devcentr.org/general-knowledge/explanation/infrastructure/toolchain-management/">Toolchain Management</a>
           ·
-          <a href="https://docs.freecli.org/freecli/philosophy/">Philosophy</a>
+          <a href="https://docs.freecli.org/freecli/philosophy.html">Philosophy</a>
         </p>
       </section>
     </main>
