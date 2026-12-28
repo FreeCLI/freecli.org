@@ -61,9 +61,46 @@ function layout({ title, description, active, body, rootPrefix = "../" }) {
         </a>
         <div class="nav-right">
           <div class="links">
-            <a href="/certify">Get Certified</a>
-            <a href="/submit">Submit</a>
-            <a href="/projects">Projects</a>
+            <a href="/plush">Plush</a>
+            <a href="/prohelp">ProHelp</a>
+            <a href="/tools">Tools</a>
+            <div class="nav-dropdown">
+              <a class="nav-dropdown-trigger" href="/specs">
+                CLI Specs
+                <span class="nav-caret" aria-hidden="true">▾</span>
+              </a>
+              <div class="nav-dropdown-menu" role="menu">
+                <a href="/specs" role="menuitem">
+                  CLI Specifications
+                  <span class="nav-item-sub">Overview &amp; compliance options</span>
+                </a>
+                <a href="/specs#basic" role="menuitem">
+                  FreeCLI Basic
+                  <span class="nav-item-sub">FC-B · portable subset</span>
+                </a>
+                <a href="/specs#extended" role="menuitem">
+                  FreeCLI Extended
+                  <span class="nav-item-sub">FC-E · superset of Basic</span>
+                </a>
+                <a href="/specs#frontier" role="menuitem">
+                  FreeCLI Frontier
+                  <span class="nav-item-sub">FC-F · superset of Extended</span>
+                </a>
+                <div class="nav-dropdown-sep" />
+                <a href="/certify" role="menuitem">
+                  Get Certified
+                  <span class="nav-item-sub">Automated validator &amp; badges</span>
+                </a>
+                <a href="/submit" role="menuitem">
+                  Submit a Release
+                  <span class="nav-item-sub">Web, OIDC, or webhook</span>
+                </a>
+                <a href="/projects" role="menuitem">
+                  Certified Projects
+                  <span class="nav-item-sub">Verified directory</span>
+                </a>
+              </div>
+            </div>
             <a href="${rootPrefix}news/"${active === "news" ? ' aria-current="page"' : ""}>News</a>
             <a href="https://docs.freecli.org/">Docs</a>
             <a href="https://github.com/FreeCLI">GitHub</a>
@@ -228,8 +265,25 @@ ${rssItems}
   await writeFile(path.join(outDir, "feed.xml"), rss, "utf8")
 
   const siteOrigin = "https://freecli.org"
+  const toolSlugs = [
+    "shell-architecture",
+    "shell-framework",
+    "open-terminal",
+    "about",
+    "info",
+    "nu-require",
+    "nu-emit",
+    "project-map",
+    "config-lifecycle",
+    "terminal-gui-prompts",
+  ]
   const sitemapUrls = [
     `${siteOrigin}/`,
+    `${siteOrigin}/plush`,
+    `${siteOrigin}/prohelp`,
+    `${siteOrigin}/specs`,
+    `${siteOrigin}/tools`,
+    ...toolSlugs.map((slug) => `${siteOrigin}/tools/${slug}`),
     `${siteOrigin}/certify`,
     `${siteOrigin}/submit`,
     `${siteOrigin}/projects`,

@@ -29,9 +29,46 @@ export default function App() {
               </A>
               <div class="nav-right">
                 <div class="links">
-                  <A href="/certify">Get Certified</A>
-                  <A href="/submit">Submit</A>
-                  <A href="/projects">Projects</A>
+                  <A href="/plush">Plush</A>
+                  <A href="/prohelp">ProHelp</A>
+                  <A href="/tools">Tools</A>
+                  <div class="nav-dropdown">
+                    <A class="nav-dropdown-trigger" href="/specs">
+                      CLI Specs
+                      <span class="nav-caret" aria-hidden="true">▾</span>
+                    </A>
+                    <div class="nav-dropdown-menu" role="menu">
+                      <A href="/specs" role="menuitem">
+                        CLI Specifications
+                        <span class="nav-item-sub">Overview &amp; compliance options</span>
+                      </A>
+                      <A href="/specs#basic" role="menuitem">
+                        FreeCLI Basic
+                        <span class="nav-item-sub">FC-B · portable subset</span>
+                      </A>
+                      <A href="/specs#extended" role="menuitem">
+                        FreeCLI Extended
+                        <span class="nav-item-sub">FC-E · superset of Basic</span>
+                      </A>
+                      <A href="/specs#frontier" role="menuitem">
+                        FreeCLI Frontier
+                        <span class="nav-item-sub">FC-F · superset of Extended</span>
+                      </A>
+                      <div class="nav-dropdown-sep" />
+                      <A href="/certify" role="menuitem">
+                        Get Certified
+                        <span class="nav-item-sub">Automated validator &amp; badges</span>
+                      </A>
+                      <A href="/submit" role="menuitem">
+                        Submit a Release
+                        <span class="nav-item-sub">Web, OIDC, or webhook</span>
+                      </A>
+                      <A href="/projects" role="menuitem">
+                        Certified Projects
+                        <span class="nav-item-sub">Verified directory</span>
+                      </A>
+                    </div>
+                  </div>
                   <a href="/news/">News</a>
                   <a href="https://docs.freecli.org/">Docs</a>
                   <a href="https://github.com/FreeCLI">GitHub</a>

@@ -4,6 +4,48 @@
     <loc>https://freecli.org/</loc>
   </url>
   <url>
+    <loc>https://freecli.org/plush</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/prohelp</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/specs</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/tools</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/tools/shell-architecture</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/tools/shell-framework</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/tools/open-terminal</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/tools/about</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/tools/info</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/tools/nu-require</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/tools/nu-emit</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/tools/project-map</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/tools/config-lifecycle</loc>
+  </url>
+  <url>
+    <loc>https://freecli.org/tools/terminal-gui-prompts</loc>
+  </url>
+  <url>
     <loc>https://freecli.org/certify</loc>
   </url>
   <url>

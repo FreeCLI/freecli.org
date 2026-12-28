@@ -489,7 +489,7 @@ html[data-theme="dark"] .theme-toggle .icon-sun {
   margin-top: 1.85rem;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.65rem;
+  gap: 0.55rem;
   justify-content: flex-start;
   animation: none;
 }
@@ -499,11 +499,12 @@ html[data-theme="dark"] .theme-toggle .icon-sun {
   align-items: center;
   justify-content: center;
   min-height: 2.5rem;
-  padding: 0 1.05rem;
+  padding: 0 0.92rem;
   border-radius: 0.45rem;
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: 0.87rem;
   font-weight: 600;
+  white-space: nowrap;
   transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 
@@ -1268,12 +1269,469 @@ html[data-theme="dark"] .shot-crop::after {
   text-underline-offset: 0.15em;
 }
 
+/* Nav dropdown (CLI Specs -> Get Certified) */
+.nav-dropdown {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-dropdown-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  text-decoration: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.nav-caret {
+  font-size: 0.72rem;
+  opacity: 0.8;
+  transition: transform 0.15s ease;
+}
+
+.nav-dropdown:hover .nav-dropdown-trigger,
+.nav-dropdown:focus-within .nav-dropdown-trigger {
+  color: var(--ink);
+}
+
+.nav-dropdown:hover .nav-caret,
+.nav-dropdown:focus-within .nav-caret {
+  transform: rotate(180deg);
+}
+
+.nav-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 15.5rem;
+  padding: 0.4rem;
+  margin-top: 0;
+  background: var(--surface-elevated);
+  border: 1px solid var(--rule);
+  border-radius: 0.55rem;
+  box-shadow: 0 12px 32px rgba(9, 14, 20, 0.16);
+  display: none;
+  flex-direction: column;
+  gap: 0.1rem;
+  z-index: 60;
+}
+
+/* Invisible hover bridge so moving pointer from trigger to menu keeps it open */
+.nav-dropdown::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: -0.5rem;
+  right: -0.5rem;
+  height: 0.65rem;
+}
+
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu {
+  display: flex;
+}
+
+html[data-theme="dark"] .nav-dropdown-menu {
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
+}
+
+.nav-dropdown-menu a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+  padding: 0.5rem 0.65rem;
+  border-radius: 0.38rem;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink) !important;
+  line-height: 1.3;
+  transition: background 0.12s ease;
+}
+
+.nav-dropdown-menu a:hover,
+.nav-dropdown-menu a:focus-visible {
+  background: var(--surface-muted);
+  color: var(--accent) !important;
+}
+
+.nav-item-sub {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.69rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.nav-dropdown-sep {
+  height: 0;
+  border-top: 1px dashed var(--grid-line);
+  margin: 0.3rem 0.35rem;
+}
+
+/* Band subtitle & clickable tier cards */
+.band-sub {
+  margin: 0.55rem 0 0;
+  max-width: 46rem;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.tier-cell.tier-link {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.tier-cell.tier-link:hover {
+  background: var(--surface-muted);
+}
+
+.tier-cell.tier-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.tier-cta {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink);
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--grid-line-faint);
+}
+
+.tier-cell.tier-basic .tier-cta { color: var(--fc-green); }
+.tier-cell.tier-extended .tier-cta { color: var(--fc-sky); }
+.tier-cell.tier-frontier .tier-cta { color: var(--fc-cyan); }
+
+.band-action-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem 1.5rem;
+  padding: 1.15rem 2rem;
+  border-top: 1px dashed var(--grid-line);
+  background: var(--surface-muted);
+}
+
+.band-action-strip .strip-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.strip-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.35rem;
+  padding: 0 1rem;
+  border-radius: 0.45rem;
+  text-decoration: none;
+  font-size: 0.87rem;
+  font-weight: 600;
+  transition: transform 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+}
+
+.strip-btn:hover {
+  transform: translateY(-1px);
+}
+
+.strip-btn.primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
+}
+
+.strip-btn.primary:hover {
+  color: var(--btn-primary-fg);
+  opacity: 0.92;
+}
+
+.strip-btn.secondary {
+  background: var(--surface-elevated);
+  color: var(--ink);
+  border: 1px solid var(--btn-secondary-border);
+}
+
+.strip-btn.secondary:hover {
+  color: var(--ink);
+  border-color: var(--accent);
+}
+
+/* Problem grid (Why FreeCLI) */
+.problem-cell {
+  padding: 1.65rem 1.75rem 1.8rem;
+  border-right: 1px dashed var(--grid-line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.problem-cell:last-child {
+  border-right: none;
+}
+
+.problem-index {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.problem-cell h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.problem-cell p {
+  margin: 0;
+  font-size: 0.91rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+/* Product & Spec Pages */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+  padding: 0.85rem 2rem;
+  border-bottom: 1px dashed var(--grid-line);
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+.breadcrumb a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: var(--accent);
+}
+
+.product-hero {
+  padding: 3rem 2.25rem 2.75rem;
+}
+
+.product-hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4.2vw, 2.9rem);
+  font-weight: 700;
+  letter-spacing: -0.032em;
+  line-height: 1.08;
+}
+
+.product-mark {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.6rem;
+  flex-shrink: 0;
+}
+
+.spec-detail-section {
+  scroll-margin-top: 4.5rem;
+}
+
+.spec-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: stretch;
+}
+
+.spec-detail-copy {
+  min-width: 0;
+  padding: 2.25rem 2rem;
+  border-right: 1px dashed var(--grid-line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.spec-detail-copy p,
+.spec-detail-copy li {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--body-prose);
+}
+
+.spec-detail-copy p {
+  margin: 0;
+}
+
+.spec-detail-copy ul {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.spec-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.74rem;
+}
+
+.spec-table-wrap {
+  min-width: 0;
+  padding: 1.85rem 2rem;
+  background: var(--surface-muted);
+}
+
+.spec-table-title {
+  margin: 0 0 0.75rem;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.spec-table th,
+.spec-table td {
+  text-align: left;
+  padding: 0.55rem 0.6rem;
+  border-bottom: 1px dashed var(--grid-line);
+  vertical-align: top;
+}
+
+.spec-table th {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.spec-table tr:last-child td {
+  border-bottom: none;
+}
+
+.status-pill {
+  display: inline-block;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.12rem 0.42rem;
+  border-radius: 0.25rem;
+  border: 1px solid var(--pass-border);
+  background: var(--pass-bg);
+  color: var(--pass-ink);
+}
+
+.status-pill.caveat {
+  border-color: color-mix(in srgb, var(--fc-amber) 35%, transparent);
+  background: color-mix(in srgb, var(--fc-amber) 12%, transparent);
+  color: var(--fc-amber);
+}
+
+.status-pill.experimental {
+  border-color: color-mix(in srgb, var(--fc-violet) 35%, transparent);
+  background: color-mix(in srgb, var(--fc-violet) 12%, transparent);
+  color: var(--fc-violet);
+}
+
+.code-panel {
+  max-width: 100%;
+  margin: 0;
+  padding: 1.15rem 1.25rem;
+  background: var(--term-bg);
+  color: var(--term-ink);
+  border: 1px solid var(--term-border);
+  border-radius: 0.55rem;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.shot-crop.tall {
+  height: 360px;
+}
+
+.shot-crop.contain-crop {
+  height: auto;
+  background: var(--surface-elevated);
+}
+
+.shot-crop.contain-crop img {
+  height: auto;
+  object-fit: contain;
+}
+
+.shot-crop.contain-crop::after {
+  display: none;
+}
+
 /* Responsive */
 @media (max-width: 860px) {
   .topnav {
     border-left: none;
     border-right: none;
     padding: 0.8rem 1.25rem;
+  }
+
+  .nav-dropdown-menu {
+    left: 0;
+    right: auto;
+    min-width: 14rem;
+  }
+
+  .spec-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .spec-detail-copy {
+    border-right: none;
+    border-bottom: 1px dashed var(--grid-line);
+    padding: 1.75rem 1.25rem;
+  }
+
+  .spec-table-wrap {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .problem-cell {
+    border-right: none;
+    border-bottom: 1px dashed var(--grid-line);
+    padding: 1.5rem 1.25rem;
+  }
+
+  .problem-cell:last-child {
+    border-bottom: none;
+  }
+
+  .band-action-strip {
+    padding: 1rem 1.25rem;
+  }
+
+  .product-hero {
+    padding: 2.25rem 1.25rem 2rem;
+  }
+
+  .breadcrumb {
+    padding: 0.75rem 1.25rem;
   }
 
   .grid-frame,

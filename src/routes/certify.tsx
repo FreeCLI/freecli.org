@@ -32,24 +32,23 @@ export default function CertifyPage() {
         </div>
         <h1>Tiered CLI Conformance &amp; Automated Certification</h1>
         <p class="portal-lede">
-          Three proper supersets (<strong>Basic &sub; Extended &sub; Frontier</strong>), each with
-          independent SemVer, a pinned Target Shell &amp; Terminal Matrix, and zero manual approval
-          queue. Legacy <code>SOS</code> (<em>Standard Operating Syntax</em>) maps to{" "}
+          Three specification tiers: <strong>Basic</strong> (a portable subset of shared classic
+          shell capabilities), <strong>Extended</strong> (superset of Basic), and{" "}
+          <strong>Frontier</strong> (superset of Extended). Each has independent SemVer, a pinned
+          Target Shell &amp; Terminal Matrix, and zero manual approval queue. Legacy{" "}
+          <code>SOS</code> (<em>Standard Operating Syntax</em>) maps to{" "}
           <strong>FreeCLI Basic 1.0.0</strong>.
         </p>
         <div class="row-gap">
           <A class="btn" href="/submit">
             Submit a Project
           </A>
+          <A class="btn secondary" href="/specs">
+            Read CLI Specs
+          </A>
           <A class="btn secondary" href="/projects">
             Browse Directory
           </A>
-          <a
-            class="btn secondary"
-            href="https://docs.freecli.org/freecli/standard-intro.html"
-          >
-            Read the Specs
-          </a>
         </div>
       </header>
 
