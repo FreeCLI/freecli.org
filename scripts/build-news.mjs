@@ -52,11 +52,12 @@ function layout({ title, description, active, body, rootPrefix = "../" }) {
   <body>
     ${themeToggle}
     <nav class="topnav" aria-label="Site">
-      <a class="brand" href="${rootPrefix}index.html">
+      <a class="brand" href="/">
         <img src="${rootPrefix}assets/logo-mark-plate.svg" width="32" height="32" alt="" />
         FreeCLI
       </a>
       <div class="links">
+        <a href="/certify">Certify</a>
         <a href="${rootPrefix}news/"${active === "news" ? ' aria-current="page"' : ""}>News</a>
         <a href="https://docs.freecli.org/">Docs</a>
         <a href="https://docs.freecli.org/freecli/philosophy.html">Philosophy</a>
@@ -212,6 +213,9 @@ ${rssItems}
   const siteOrigin = "https://freecli.org"
   const sitemapUrls = [
     `${siteOrigin}/`,
+    `${siteOrigin}/certify`,
+    `${siteOrigin}/submit`,
+    `${siteOrigin}/projects`,
     `${siteOrigin}/news/`,
     ...posts.map((post) => `${siteOrigin}/news/${post.slug}.html`),
   ]

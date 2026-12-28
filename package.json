@@ -4,8 +4,10 @@
   "type": "module",
   "packageManager": "pnpm@10.28.2",
   "scripts": {
-    "build": "pnpm test && node scripts/build-news.mjs",
-    "stage": "node scripts/stage-dist.mjs",
+    "dev": "pnpm stage:public && vinxi dev",
+    "build": "pnpm test && pnpm stage:public && vinxi build",
+    "start": "vinxi start",
+    "stage:public": "node scripts/stage-public.mjs",
     "news": "node scripts/build-news.mjs",
     "diagrams": "node scripts/build-diagrams.mjs && node scripts/sync-playtime-diagrams.mjs --sync",
     "diagrams:check": "node scripts/build-diagrams.mjs --check && node scripts/sync-playtime-diagrams.mjs",
@@ -13,9 +15,21 @@
     "playtime:check": "node scripts/sync-playtime-diagrams.mjs",
     "test": "node scripts/build-news.mjs && pnpm diagrams:check && node scripts/validate-site.mjs"
   },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.15",
+    "@solidjs/meta": "^0.29.4",
+    "@solidjs/router": "^0.15.0",
+    "@solidjs/start": "^1.1.0",
+    "jose": "^6.0.0",
+    "solid-js": "^1.9.5",
+    "vinxi": "^0.5.7"
+  },
   "devDependencies": {
     "@asciidoctor/core": "^4.1.1",
     "@devcentr/themed-svg": "0.1.1",
     "@xmldom/xmldom": "0.9.12"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }

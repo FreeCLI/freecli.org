@@ -2,10 +2,16 @@
 !.gitignore
 !README.adoc
 !CHANGELOG.adoc
-!index.html
 !package.json
 !pnpm-lock.yaml
 !dprint.jsonc
+!app.config.ts
+!tsconfig.json
+!.env.example
+!CNAME
+!netlify.toml
+!src/
+!src/**
 !assets/
 !assets/**
 !scripts/
@@ -22,8 +28,6 @@ diagrams/.cache/**
 !news/feed.xml
 !robots.txt
 !sitemap.xml
-!CNAME
-!netlify.toml
 !.github/
 !.github/**
 !/.editorconfig

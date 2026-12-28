@@ -1,5 +1,8 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
 [build]
-  command = "pnpm build && pnpm stage"
+  command = "pnpm build"
   publish = "dist"
+
+[functions]
+  node_bundler = "esbuild"
