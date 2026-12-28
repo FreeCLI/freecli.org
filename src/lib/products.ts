@@ -303,6 +303,37 @@ cd terminal-gui-prompts
     docsUrl: "https://docs.freecli.org/tools/",
     relatedSpecs: ["extended"],
   },
+  {
+    slug: "reload",
+    name: "reload",
+    tagline: "Cross-shell environment and PATH reloader superseding Chocolatey refreshenv.",
+    category: "CLI Utility",
+    hue: "green",
+    summary:
+      "Reads Windows Machine, User, and Volatile Registry hives directly via Unicode Win32 APIs (zero wmic) or POSIX /etc/environment, expands REG_EXPAND_SZ references, deduplicates PATH/PATHEXT, and updates live shells via lightweight wrappers or Plush Shell's native built-in.",
+    problem:
+      "Stale PATH and environment variables break terminals after installs, and Chocolatey refreshenv depends on deprecated/removed wmic.exe while failing inconsistently across PowerShell, Nushell, bash, and cmd.",
+    highlights: [
+      "Zero wmic dependency: direct RegOpenKeyExW, RegEnumValueW, and ExpandEnvironmentStringsW reads.",
+      "Provides both `reload` and `env reload` across PowerShell (wrapper.pwsh.ps1), Nushell, bash/zsh, fish, and cmd.",
+      "Non-invasive PowerShell 7 ReadLine interop with uutils coreutils so non-reload `env` calls pass straight through.",
+      "Recovers User PATH entries dropped by Windows Explorer's cliff, preserves session vars, redacts secret values in diffs, and ships as DevCentr's `env-reload` Helper.",
+    ],
+    usageTitle: "Install wrapper & reload",
+    usageSnippet: `# Install shell wrapper once (pwsh, nu, bash, zsh, fish, cmd)
+reload wrapper install
+
+# Reload current session
+reload
+env reload
+
+# Preview changes without mutating
+reload --diff
+reload --json`,
+    repoUrl: "https://github.com/FreeCLI/reload",
+    docsUrl: "https://docs.freecli.org/tools/reload/",
+    relatedSpecs: ["basic"],
+  },
 ];
 
 export function getToolBySlug(slug: string): ToolProduct | undefined {

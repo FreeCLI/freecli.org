@@ -20,6 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      - name: Checkout FreeCLI/shell-architecture diagrams
+        uses: actions/checkout@v7
+        with:
+          repository: FreeCLI/shell-architecture
+          path: _diagram-src
+
       - uses: pnpm/action-setup@v6
 
       - uses: actions/setup-node@v7

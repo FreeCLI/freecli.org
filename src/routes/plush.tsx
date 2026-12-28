@@ -138,6 +138,10 @@ export default function PlushPage() {
                 structured component rendering.
               </li>
               <li>
+                <code>reload</code> and <code>env reload</code> refresh OS environment variables and{" "}
+                <code>PATH</code> in-process with secret-value redaction and session preservation.
+              </li>
+              <li>
                 <code>lang</code> switches regional display/input language and saves to{" "}
                 <code>config.kdl</code>.
               </li>
@@ -174,6 +178,9 @@ pwsh -File tools/install-windows-terminal-fragment.ps1`}</pre>
               </A>
               <A class="strip-btn secondary" href="/prohelp">
                 Explore ProHelp
+              </A>
+              <A class="strip-btn secondary" href="/tools/reload">
+                reload CLI
               </A>
               <A class="strip-btn secondary" href="/tools/open-terminal">
                 open-terminal host

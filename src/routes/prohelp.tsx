@@ -72,11 +72,12 @@ export default function ProHelpPage() {
               <span class="showcase-kicker hue-green">Intro-First Blank Run</span>
               <h3>Helpful before you know the flags</h3>
               <p>
-                Bare invocation prints your app icon slot, title, summary, description, links,{" "}
-                <code>&lt;cmd&gt; -h</code>, and <code>help &lt;cmd&gt; &lt;topic&gt;</code>{" "}
-                without dumping a wall of flags. It also detects whether the global shell{" "}
-                <code>help</code> wrapper is installed and reports live shell incompatibilities
-                only when one is actually present.
+                Bare invocation prints an unpainted blank line 1, inline <code>֍</code> marker,
+                optional app icon (<code>icon</code> or <code>icon from-exe</code>, omitted cleanly
+                when unset), title, summary, description, links, <code>&lt;cmd&gt; -h</code>, and{" "}
+                <code>help &lt;cmd&gt; &lt;topic&gt;</code> without dumping a wall of flags. It also
+                shows a calm <code>ⓘ</code> notice when the global shell <code>help</code> wrapper
+                is missing and reports live shell incompatibilities only when present.
               </p>
             </div>
             <div class="showcase-media">
@@ -158,8 +159,9 @@ export default function ProHelpPage() {
                 <code>check --strict</code>).
               </li>
               <li>
-                <code>prohelp wrapper install</code> enables global <code>help &lt;cmd&gt;</code>{" "}
-                in bash, zsh, fish, nu, and pwsh.
+                <code>prohelp wrapper install</code> installs global <code>help &lt;cmd&gt;</code>{" "}
+                in bash, zsh, fish, nu, and pwsh (<code>wrapper.pwsh.ps1</code>, with scrollable{" "}
+                <code>help pwsh</code> windows and direct <code>Get-Help</code> pass-through).
               </li>
               <li>
                 Replaces legacy <code>?i</code> / <code>-?</code> with{" "}
